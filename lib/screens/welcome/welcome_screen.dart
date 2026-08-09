@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'role_selection/role_selection_screen.dart';
+import '../role_selection/role_selection_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
@@ -103,49 +103,50 @@ class WelcomeScreen extends StatelessWidget {
                     const Spacer(),
 
                     // Get Started Button
-                    SizedBox(
-                      width: double.infinity,
-                      height: 62,
+                  Center(
+                    child: SizedBox(
+                      width: 220, // change to 200-240 as you like
+                      height: 56,
                       child: ElevatedButton(
                         onPressed: () {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) =>
-                                  const RoleSelectionScreen(),
+                              builder: (context) => const RoleSelectionScreen(),
                             ),
                           );
                         },
                         style: ElevatedButton.styleFrom(
                           backgroundColor: const Color(0xff2E7D32),
-                          elevation: 10,
-                          shadowColor: const Color(
-                            0xff2E7D32,
-                          ).withValues(alpha: 0.35),
+                          elevation: 8,
+                          shadowColor: const Color(0xff2E7D32).withValues(alpha: 0.35),
                           shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(35),
+                            borderRadius: BorderRadius.circular(30),
                           ),
                         ),
                         child: const Row(
                           mainAxisAlignment: MainAxisAlignment.center,
+                          mainAxisSize: MainAxisSize.min,
                           children: [
                             Text(
                               "Get Started",
                               style: TextStyle(
-                                fontSize: 19,
+                                fontSize: 18,
                                 fontWeight: FontWeight.bold,
                                 color: Colors.white,
                               ),
                             ),
-                            SizedBox(width: 10),
+                            SizedBox(width: 8),
                             Icon(
                               Icons.arrow_forward_rounded,
                               color: Colors.white,
-                            ),
+                              size: 20,
+          ),
                           ],
                         ),
                       ),
                     ),
+                  ),  
 
                     const SizedBox(height: 18),
 
