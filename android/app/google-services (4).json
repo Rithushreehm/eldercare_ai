@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "890346689426",
+    "project_id": "eldercare-ai-c69db",
+    "storage_bucket": "eldercare-ai-c69db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890346689426:android:33c62b04faeafa4fac674b",
+        "android_client_info": {
+          "package_name": "com.example.eldercare_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU1SAYicsXuZJgmvbJNqMa2uZ_ngvGTbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

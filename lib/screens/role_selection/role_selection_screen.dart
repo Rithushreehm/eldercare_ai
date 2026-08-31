@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../auth/caretaker/caretaker_login_screen.dart';
+import '../auth/elder/elder_login_screen.dart';
 
 class RoleSelectionScreen extends StatelessWidget {
   const RoleSelectionScreen({super.key});
@@ -85,7 +87,12 @@ class RoleSelectionScreen extends StatelessWidget {
                       Icons.shield_outlined,
                     ],
                     onTap: () {
-                      // TODO: Elder Login
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => const ElderLoginScreen(),
+                        ),
+                      );
                     },
                   ),
 
@@ -105,7 +112,12 @@ class RoleSelectionScreen extends StatelessWidget {
                       Icons.bar_chart_outlined,
                     ],
                     onTap: () {
-                      // TODO: Caretaker Login
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => const CaretakerLoginScreen(),
+                        ),
+                      );
                     },
                   ),
 
